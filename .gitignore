@@ -1,0 +1,5 @@
+# Deployment-specific alias maps and credentials belong to the installing host.
+skills/paseo-agent-orchestration/references/aliases.md
+config/
+*.local.json
+.env

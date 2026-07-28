@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "provider": "provider/model",
+    "thinking": "high",
+    "mode": "auto-review",
+    "baseBranch": "main"
+  },
+  "repositories": {
+    "repository-alias": {
+      "path": "/absolute/path/to/source/checkout",
+      "baseBranch": "main"
+    }
+  }
+}

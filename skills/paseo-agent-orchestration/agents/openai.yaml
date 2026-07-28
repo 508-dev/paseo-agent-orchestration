@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paseo Agent Orchestration"
+  short_description: "Coordinate trusted Paseo coding agents"
+  default_prompt: "Use $paseo-agent-orchestration to coordinate this Paseo coding task."
